@@ -4,6 +4,7 @@ const zh=document.documentElement.lang.startsWith('zh')
 const t=(en,cn)=>zh?cn:en
 const $=id=>document.getElementById(id)
 const openingTitle=document.title,service=document.body.dataset.service
+const editorial=document.body.dataset.thread||'opening'
 const base=(location.hostname==='localhost'||location.hostname==='127.0.0.1'||location.origin===service?'':service)+'/api/'
 const anon=t('Anonymous','匿名')
 const idRe=/^post\/([a-f0-9-]{36})(\/comments)?$/
@@ -20,7 +21,7 @@ function storage(key,val){
   else return localStorage.getItem('planetary:'+key)
  }catch{}
 }
-let session=new Map(),current='opening',view=0,afterPost='',conversation='opening'
+let session=new Map(),current=editorial,view=0,afterPost='',conversation=editorial
 const explain=err=>({
  limited:t('Duplicate or too many submissions. Please wait a minute.','内容重复或发送过快，请稍后再试。'),
  invalid:t('Check the text and try again.','请检查标题和正文，不能只填空格。'),
@@ -106,7 +107,7 @@ async function thread(ticket,id,focus,before=0){
  if(!before){
   $('count').textContent=''
   el.replaceChildren()
-  if(id!=='opening')story.replaceChildren(make('div',t('Loading…','正在加载……'),'help'))
+  if(id!==editorial)story.replaceChildren(make('div',t('Loading…','正在加载……'),'help'))
  }
  try{
   const data=await api('thread?id='+id+(before?'&before='+before:''))
@@ -125,7 +126,7 @@ async function thread(ticket,id,focus,before=0){
   if(focus)goToComments()
  }catch(e){
   if(ticket!==view)return
-  const box=id!=='opening'&&!before?story:el
+  const box=id!==editorial&&!before?story:el
   if(box===story)box.replaceChildren()
   fail(box,e,()=>route(false))
  }
@@ -136,9 +137,9 @@ function goToComments(){
 }
 function route(scroll=true){
  const ticket=++view,hash=location.hash.slice(1),match=hash.match(idRe)
- current=match?match[1]:'opening'
+ current=match?match[1]:editorial
  const archive=hash==='articles',editing=hash==='write',reading=!(archive||editing)
- const anchor=current==='opening'?'#comments':'#post/'+current+'/comments'
+ const anchor=current===editorial?'#comments':'#post/'+current+'/comments'
  const commenting=hash==='comments'||Boolean(match?.[2])
  document.querySelector('.discussion-link').href=anchor
  document.querySelector('.lang').hash=hash
@@ -146,12 +147,14 @@ function route(scroll=true){
  $('archive').hidden=!archive
  $('editor').hidden=!editing
  $('reading').hidden=!reading
- $('opening').hidden=current!=='opening'
- $('story').hidden=current==='opening'
- $('comments').hidden=current!=='opening'
+ $('opening').hidden=current!==editorial
+ $('story').hidden=current===editorial
+ $('comments').hidden=current!==editorial
  notice(afterPost)
  afterPost=''
- if(scroll&&!commenting)window.scrollTo(0,0)
+ const question=/^q\d{2}$/.test(hash)&&$(hash)
+ if(question)question.scrollIntoView({block:'start'})
+ else if(scroll&&!commenting)window.scrollTo(0,0)
  if(archive)return list(ticket)
  if(editing)return
  if(conversation!==current){
@@ -159,8 +162,8 @@ function route(scroll=true){
   $('comment-form').querySelector('.message').textContent=''
   conversation=current
  }
- if(commenting&&current==='opening')goToComments()
- return thread(ticket,current,commenting&&current!=='opening')
+ if(commenting&&current===editorial)goToComments()
+ return thread(ticket,current,commenting&&current!==editorial)
 }
 function attach(form,article){
  const submit=form.querySelector('button[type=submit]'),status=form.querySelector('.message')

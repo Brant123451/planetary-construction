@@ -116,6 +116,21 @@ textarea{min-height:136px}
 .text,.more,.cancel{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .text{font-size:.92rem}
 .more,.cancel{display:inline-block;margin:24px 0}
+.related{border-top:1px solid var(--line);margin-top:44px;padding-top:23px}
+.related a{font:525 1.36rem/1.42 var(--serif);text-decoration:none;display:block}
+.related span{display:block;color:var(--note);font:500 .955rem/1.65 var(--sans);margin-bottom:6px}
+[data-thread=twenty-questions] #opening h2{border-top:1px solid var(--line);padding-top:1.3em;margin:1.9em 0 .9em}
+#opening h3{display:grid;grid-template-columns:2.15rem auto;align-items:baseline;gap:.48rem;font:585 clamp(1.25rem,2.2vw,1.52rem)/1.33 var(--serif);margin:1.58em 0 .5em;letter-spacing:-.017em;scroll-margin-top:2rem;text-wrap:pretty}
+#opening h2+h3{margin-top:0}
+#opening:lang(zh-Hans) h3{font:590 clamp(1.13rem,2.05vw,1.27rem)/1.56 var(--sans);letter-spacing:0}
+#opening .number{font:560 1.03rem/1.4 var(--sans);font-variant-numeric:tabular-nums;text-decoration:none;color:var(--accent)}
+#opening h3:target .number,#opening .number:hover{text-decoration:underline}
+#opening a.source{text-decoration-color:#af6a50}
+@media(max-width:520px){
+ #opening h3{grid-template-columns:1.7rem auto;gap:.28rem}
+ #opening .number{font-size:.95rem}
+ .related a{font-size:1.22rem}
+}
 @media(max-width:720px){
  header{flex-wrap:wrap;gap:0;min-height:0;padding:8px 0 12px}
  nav{order:3;flex-basis:100%;justify-content:flex-start;gap:24px;margin-top:7px}
@@ -127,6 +142,7 @@ textarea{min-height:136px}
  .submit-row .primary{margin-left:auto}
 }
 @media print{
- header nav,.after,#comments,#notice,form,.text,.cancel{display:none!important}
+ header nav,.after,#comments,#notice,form,.text,.cancel,.related{display:none!important}
+ h3{break-after:avoid}
 
 }

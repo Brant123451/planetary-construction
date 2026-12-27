@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brant123451.github.io/planetary-construction/sitemap.xml

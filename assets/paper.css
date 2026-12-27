@@ -118,6 +118,8 @@ textarea{min-height:136px}
 .more,.cancel{display:inline-block;margin:24px 0}
 .related{border-top:1px solid var(--line);margin-top:44px;padding-top:23px}
 .related a{font:525 1.36rem/1.42 var(--serif);text-decoration:none;display:block}
+.related a+a{margin-top:20px}
+.together{white-space:nowrap}
 .related span{display:block;color:var(--note);font:500 .955rem/1.65 var(--sans);margin-bottom:6px}
 [data-thread=twenty-questions] #opening h2{border-top:1px solid var(--line);padding-top:1.3em;margin:1.9em 0 .9em}
 #opening h3{display:grid;grid-template-columns:2.15rem auto;align-items:baseline;gap:.48rem;font:585 clamp(1.25rem,2.2vw,1.52rem)/1.33 var(--serif);margin:1.58em 0 .5em;letter-spacing:-.017em;scroll-margin-top:2rem;text-wrap:pretty}

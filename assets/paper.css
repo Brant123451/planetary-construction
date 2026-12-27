@@ -10,7 +10,7 @@ body{background:var(--paper);color:var(--ink);margin:0;font-family:var(--serif);
 header,main{margin-inline:auto;width:min(89%,760px)}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);min-height:85px}
 .name{display:inline-flex;align-items:center;gap:8px;font-size:1.45rem;letter-spacing:-.05em;font-weight:565;line-height:1.1}
-.name img{width:1.07em;height:1.07em}
+.name img{width:1.2em;height:1.2em;flex:none;color-scheme:only light}
 a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:#999487}
 a:hover,a:focus-visible{color:var(--accent)}
 .lang{font:500 .95rem/1.4 var(--sans);padding:13px 0;text-decoration:none;white-space:nowrap}

@@ -1,25 +1,57 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Planetary Construction</title><meta name="description" content="An independent research journal on the machines, energy and AI needed to build on the Moon.">
-<link rel="canonical" href="https://brant123451.github.io/planetary-construction/index.html"><link rel="alternate" hreflang="en" href="https://brant123451.github.io/planetary-construction/index.html"><link rel="alternate" hreflang="zh-Hans" href="https://brant123451.github.io/planetary-construction/zh/index.html">
-<meta property="og:title" content="Planetary Construction"><meta property="og:type" content="website"><meta property="og:description" content="An independent research journal on the machines, energy and AI needed to build on the Moon."><meta property="og:url" content="https://brant123451.github.io/planetary-construction/index.html"><meta property="og:image" content="https://brant123451.github.io/planetary-construction/assets/landscape.webp"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/mark.svg"><link rel="preload" href="assets/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/main.css"><script defer src="assets/site.js"></script>
-<script defer src="assets/models.js"></script>
-</head><body class="home">
-<a class="skip" href="#main">Skip to content</a>
-<header><div class="container header"><a class="wordmark" href="index.html"><img src="assets/mark.svg" width="34" height="34" alt="">Planetary Construction</a><nav id="menu" aria-label="Main navigation"><a href="research.html" >Research</a><a href="models.html" >Simulations</a><a href="roadmap.html" >Roadmap</a><a href="log.html" >Engineering log</a><a class="mobile-mission" href="mission.html">Our mission</a></nav>
-<div class="tools"><a class="language" href="zh/index.html" hreflang="zh-Hans"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.1" ry="9.4"/><path d="M3 12h18"/></svg>中文</a><a class="btn sm black topmission" href="mission.html">Our mission</a><button id="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 17h18"/></svg></button></div></div></header>
-<main id="main" class="container"><section class="hero"><div class="hero-copy">
- <h1>Construction<br>beyond Earth</h1><p>An independent research journal on the machines, energy and AI needed to build on the Moon.</p>
- <div class="actions"><a class="btn black" href="research.html">Explore research</a><a class="btn secondary" href="models.html"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h6m4 0h8"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="11" cy="18" r="2"/></svg>Run a simulation</a></div>
- </div><div class="hero-art"><img class="illustration" src="assets/landscape.webp" width="1536" height="1024" alt="A tracked excavator and a haul rover on a future lunar worksite" fetchpriority="high"></div></section>
- <section class="latest"><div class="section-head"><h2>Latest research</h2><a class="line-link" href="research.html">View all research</a></div>
- <div class="cards"><a class="story" href="first-cargo.html"><div class="art cargo"><img class="illustration" src="assets/cargo.webp" width="1536" height="1024" alt="A cargo rover with strapped equipment boxes" loading="lazy"></div><div class="tag">Logistics</div><h3>The first ten tonnes on the Moon</h3><p>An excavator earns its place on the lander only if it can get off, charge and start digging. What else has to fly?</p></a><a class="story" href="five-spares.html"><div class="art arm"><img class="illustration" src="assets/arm.webp" width="1536" height="1024" alt="An industrial arm lifting a replacement drive" loading="lazy"></div><div class="tag">Robotics</div><h3>Who repairs the robots?</h3><p>A fleet of 100 machines can keep five in reserve. Where those five can work changes the odds of finishing the job.</p></a><a class="story" href="long-shadow.html"><div class="art solar"><img class="illustration" src="assets/solar.webp" width="1536" height="1024" alt="A pair of solar arrays on rocky ground" loading="lazy"></div><div class="tag">Energy</div><h3>354 hours without sunlight</h3><p>When sunlight disappears, the work schedule can save more launch mass than a better battery.</p></a></div></section>
- <section class="spotlight"><div><h2>Five spare robots.<br>Where do they go?</h2><p>A hundred machines work across five trades. Change the chance of a successful repair and compare two ways to keep all five trades staffed.</p><a class="line-link" id="fleet-link" href="models.html#fleet">See the full model</a></div>
- <div class="mini"><label for="success">Repair success rate<output for="success" id="rate">99%</output></label><input type="range" min="95" max="100" step="0.1" value="99" id="success"><div id="comparison" aria-live="polite"></div><small>Illustrative year-end capacity, assuming independent failures.</small></div></section>
- <section class="closing"><h2>First, a road on Earth.</h2><p>The first field test I want to run is a stretch of road that machines can survey, grade and verify without a person on site.</p><a class="btn black" href="roadmap.html">Read the roadmap</a></section></main>
-<footer class="container"><div class="foot"><a class="wordmark" href="index.html"><img src="assets/mark.svg" width="34" height="34" alt="">Planetary Construction</a><nav aria-label="Footer"><a href="research.html" >Research</a><a href="models.html" >Simulations</a><a href="roadmap.html" >Roadmap</a><a href="log.html" >Engineering log</a><a href="mission.html">Our mission</a></nav></div><div class="fine"><span>An independent engineering journal</span><a href="https://github.com/Brant123451/planetary-construction">Source on GitHub</a></div></footer>
-<div class="toast" role="status"></div></body></html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who builds after we land on the Moon? · Planetary Construction</title>
+<meta name="description" content="We want to build a construction company for the age of interstellar travel. The first project worth studying may be a short road from a lunar landing area to a storage yard. What equipment would it take to build that road? Who repairs the machines when nobody is on site? Once the road is in service, what can the next mission leave behind on Earth? We founded Planetary Construction so that people from different disciplines could work through these questions in public, using the same construction project. This paper sets out our long-term aim and proposes a first test on Earth.">
+<link rel="canonical" href="https://brant123451.github.io/planetary-construction/">
+<link rel="alternate" hreflang="en" href="https://brant123451.github.io/planetary-construction/">
+<link rel="alternate" hreflang="zh-Hans" href="https://brant123451.github.io/planetary-construction/zh/">
+<meta property="og:title" content="Who builds after we land on the Moon?">
+<meta property="og:description" content="We want to build a construction company for the age of interstellar travel. The first project worth studying may be a short road from a lunar landing area to a storage yard. What equipment would it take to build that road? Who repairs the machines when nobody is on site? Once the road is in service, what can the next mission leave behind on Earth? We founded Planetary Construction so that people from different disciplines could work through these questions in public, using the same construction project. This paper sets out our long-term aim and proposes a first test on Earth.">
+<meta property="og:site_name" content="Planetary Construction">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://brant123451.github.io/planetary-construction/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="assets/paper.css">
+</head>
+<body>
+<header>
+ <span class="name"><img src="assets/mark.svg" alt="" width="24" height="24">Planetary Construction</span>
+ <a class="lang" lang="zh-Hans" hreflang="zh-Hans" href="zh/index.html">中文</a>
+</header>
+<main>
+<article>
+ <div class="meta">Inaugural paper<span aria-hidden="true">·</span><time datetime="2026-12-27">December 27, 2026</time></div>
+ <h1>Who builds after we land on the Moon?</h1>
+ <p class="subtitle">The purpose and mission of Planetary Construction</p>
+ <section class="abstract"><h2>Abstract</h2>
+ <p>We want to build a construction company for the age of interstellar travel. The first project worth studying may be a short road from a lunar landing area to a storage yard. What equipment would it take to build that road? Who repairs the machines when nobody is on site? Once the road is in service, what can the next mission leave behind on Earth? We founded Planetary Construction so that people from different disciplines could work through these questions in public, using the same construction project. This paper sets out our long-term aim and proposes a first test on Earth.</p></section>
+ <h2>1. What would planetary construction capacity mean?</h2>
+<p>Imagine that the first cargo lander has touched down. An excavator sits strapped to the deck. Unloading it requires a crane, and the crane is still packed in the hold. Both machines may meet every performance specification and work could still stall before the first bucket of soil moves.</p>
+<p>This example suggests a simple design rule. Every tool, source of power and working surface needed for a task must be available before that task begins. Follow the sequence far enough and the question of how to get one machine off a lander becomes a question of how a site can power its equipment, repair it, replenish parts and prepare the ground for another site.</p>
+<p>By planetary construction capacity we mean the ability to sustain and expand construction locally. We propose a test. Hold the annual mass of machinery and spares imported from Earth constant. After accounting for wear and time spent on repairs, can the site deliver more work to the same acceptance standard over several successive construction cycles? The first road would test only a small part of that long-term ambition.</p>
+<h2>2. Why study this in public?</h2>
+<p>Metzger and colleagues used a simplified model to examine how a small initial shipment of machinery might support the growth of lunar industry.<sup><a href="#ref-1" aria-label="Reference 1">[1]</a></sup> NASA’s Jet Propulsion Laboratory plans to use three small rovers to demonstrate autonomous cooperative mapping in its CADRE project.<sup><a href="#ref-2" aria-label="Reference 2">[2]</a></sup> Schuler and colleagues proposed modular excavation equipment that would let robots exchange tools and replace components.<sup><a href="#ref-3" aria-label="Reference 3">[3]</a></sup></p>
+<p>These lines of research meet in a practical disagreement. If one tonne of payload capacity remains, should we use it for another hauler or for a repair kit that can service several machines? The hauler might shorten the job when everything runs well. The kit might save the project if a critical machine stops. The choice depends on the haul distance, failure history, repair time and the date of the next landing.</p>
+<p>That is why we started this site. A construction planner can supply the schedule. A mechanic can identify the hardest fault to clear. A mission planner can check what will fit on the lander. Given the same manifest, deadline and acceptance criteria, each can point to the assumption they dispute and the test most likely to settle it.</p>
+<h2>3. A first road on Earth</h2>
+<p>We propose building a short road on a closed test site on Earth. Before work begins, we would publish the terrain survey, design cross sections, tolerances, deadline and equipment list. An AI system would schedule excavation, haulage, placement and grading. Each machine would act on its own sensor readings. An independent survey team would check the finished road against the design.</p>
+<p>We would run repeated paired trials on comparable sections of road. One fleet would get an extra hauler and the other a repair kit, subject to the same mass allowance. We would measure progress under normal conditions, then simulate the same drive failure at the same stage of construction and observe how each fleet reschedules the work. Alongside total construction time, we would record the time until the next road section passes inspection, energy consumed and the duration of human intervention on site or by remote control.</p>
+<p>If the fleet with the extra hauler consistently delivers the next acceptable section sooner, we would have to reconsider the case for giving repair equipment priority. Ground trials can help us choose an operating plan. Lunar dust, reduced gravity and prolonged darkness each require separate tests.</p>
+<h2>4. Who would pay for the road?</h2>
+<p>The next mission could bring its own equipment or hire a contractor to move cargo from the landing area to the yard. A contractor needs a minimum fee that covers freight, equipment, energy, maintenance and the cost of capital. The customer needs to establish what they could actually remove from their manifest by buying the service and how much money that would save.</p>
+<p>Even a tonne of avoided cargo could save the customer nothing. If the customer has paid for the whole lander and has no other use for the space, removing that tonne leaves the bill unchanged. The most useful evidence for a first contract would be actual quotes for both alternatives, together with the customer’s deadline and reliability requirements.</p>
+<h2>5. The mission of this journal</h2>
+<p>Our mission is to keep a public engineering record that others can check, correct and build on as we work towards a construction company for the age of interstellar travel. Each paper should state its assumptions, the evidence behind them and what remains unknown. A trial that misses its deadline deserves a full account, especially of the step at which work stopped.</p>
+<p>We invite readers to start with the road. If you were responsible for the first shipment, what would you do with the last tonne of payload capacity? What observation from a real worksite would change your mind?</p>
+ <section class="refs"><h2>References</h2>
+ <ol><li id="ref-1">Metzger, P. T., Muscatello, A., Mueller, R. P., &amp; Mantovani, J. (2013). <a href="https://doi.org/10.1061/%28ASCE%29AS.1943-5525.0000236" rel="external">Affordable, Rapid Bootstrapping of the Space Industry and Solar System Civilization</a>. Journal of Aerospace Engineering, 26(1).</li>
+<li id="ref-2">NASA Jet Propulsion Laboratory. <a href="https://www.jpl.nasa.gov/missions/cadre/" rel="external">Cooperative Autonomous Distributed Robotic Exploration (CADRE)</a>. Mission overview.</li>
+<li id="ref-3">Schuler, J., Mueller, R., Nayar, H., Wilcox, B., &amp; Howe, A. S. (2020). <a href="https://ntrs.nasa.gov/citations/20210012148" rel="external">Maintenance-optimized Modular Robotic Concepts for Planetary Surface ISRU Excavators</a>. NASA Technical Reports Server, 20210012148. Preprint.</li></ol></section>
+</article>
+</main>
+</body>
+</html>

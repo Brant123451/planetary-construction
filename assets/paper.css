@@ -1,0 +1,70 @@
+@font-face{font-family:Text;src:url(source-serif-4.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:Label;src:url(dm-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+ --paper:#faf9f5;--ink:#24231f;--note:#68655e;--line:#d9d6cd;--accent:#9b3d1f;
+ --serif:Text,Georgia,"Songti SC","Source Han Serif SC","Noto Serif CJK SC",STSong,SimSun,serif;
+ --sans:Label,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font-family:var(--serif);text-rendering:optimizeLegibility}
+header,main{margin-inline:auto;width:min(89%,760px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);min-height:85px}
+.name{display:inline-flex;align-items:center;gap:8px;font-size:1.45rem;letter-spacing:-.05em;font-weight:565;line-height:1.1}
+.name img{width:1.07em;height:1.07em}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:#999487}
+a:hover,a:focus-visible{color:var(--accent)}
+.lang{font:500 .95rem/1.4 var(--sans);padding:13px 0;text-decoration:none;white-space:nowrap}
+main{padding:clamp(44px,6vw,76px) 0 88px}
+.meta{font:470 .95rem/1.5 var(--sans);color:var(--note);display:flex;align-items:center;gap:10px}
+h1,h2,p{margin:0}
+h1,h2{text-wrap:balance;font-weight:535;line-height:1.19;letter-spacing:-.033em}
+h1{font-size:clamp(2.32rem,5.6vw,3.75rem);line-height:1.04;margin:21px 0 14px;letter-spacing:-.046em}
+h2{font-size:clamp(1.6rem,3.4vw,2rem);margin:1.62em 0 .64em}
+p{font-size:clamp(1.19rem,2vw,1.34rem);line-height:1.7;letter-spacing:-.006em;color:#2c2a26}
+p+p{margin-top:1.02em}
+.subtitle{font-size:clamp(1.24rem,2.4vw,1.64rem);line-height:1.4;color:#5e5a52;text-wrap:pretty}
+.abstract{margin-top:43px;border-block:1px solid var(--line);padding:29px 0 32px}
+.abstract h2,.refs h2{font:620 1.02rem/1.5 var(--sans);margin:0 0 10px;letter-spacing:0}
+.abstract p{font-size:clamp(1.1rem,1.87vw,1.24rem);line-height:1.64}
+sup{vertical-align:baseline;position:relative;top:-.45em;font:550 .67em/0 var(--sans);margin:0 .13em}
+sup a{color:var(--accent);text-decoration:none}
+.refs{margin-top:56px;border-top:1px solid var(--line);padding-top:28px}
+ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:references}
+li{counter-increment:references;position:relative;padding-left:2em;scroll-margin-top:22px;color:#55534d;overflow-wrap:anywhere;font:400 1.01rem/1.63 var(--sans)}
+li:before{content:"[" counter(references) "]";position:absolute;left:0;color:var(--note)}
+li+li{margin-top:16px}
+li a{color:var(--ink)}
+:lang(zh-Hans) h1{font-size:clamp(1.75rem,5.15vw,3.36rem);line-height:1.28;letter-spacing:-.028em;font-weight:600}
+:lang(zh-Hans) h2{font-size:clamp(1.32rem,3.15vw,1.74rem);letter-spacing:0;font-weight:600;line-height:1.5;margin-top:1.72em}
+:lang(zh-Hans) p{font:400 clamp(1.07rem,1.78vw,1.18rem)/1.98 var(--sans);letter-spacing:.012em}
+:lang(zh-Hans) .subtitle{font:400 clamp(1.17rem,2.4vw,1.48rem)/1.5 var(--serif);letter-spacing:.02em}
+:lang(zh-Hans) .abstract p{font-size:clamp(1.04rem,1.72vw,1.135rem);line-height:1.92}
+:lang(zh-Hans) .abstract h2,:lang(zh-Hans) .refs h2{margin-top:0;font:600 1.08rem/1.55 var(--sans);letter-spacing:.02em}
+@media(max-width:600px){
+ header{min-height:65px}
+ .name{font-size:clamp(1.03rem,4.8vw,1.35rem);gap:6px}
+ .lang,.meta{font-size:.875rem}
+ main{padding:38px 0 58px}
+ h1{margin:15px 0 12px}
+ :lang(zh-Hans) h1{font-size:7.04vw;line-height:1.35}
+ .abstract{margin-top:30px;padding:23px 0 24px}
+ h2{margin-top:1.45em}
+ .refs{margin-top:42px}
+ li{font-size:.93rem;line-height:1.6}
+}
+@media print{
+ @page{margin:20mm}
+ :root{--paper:white;--ink:black}
+ header,main{width:100%;max-width:none}
+ header{min-height:40px}
+ main{padding:22px 0 0}
+ .lang{display:none}
+ h1,:lang(zh-Hans) h1{font-size:25pt}
+ h2,:lang(zh-Hans) h2{font-size:15pt}
+ p,.abstract p,:lang(zh-Hans) p,:lang(zh-Hans) .abstract p{font-size:11pt;line-height:1.65;widows:3;orphans:3}
+ .abstract{margin-top:20px;padding:13px 0}
+ .refs{margin-top:32px}
+ h1,h2{break-after:avoid}
+ li,.abstract{break-inside:avoid}
+ li{font-size:9.5pt}
+}

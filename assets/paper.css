@@ -126,7 +126,16 @@ textarea{min-height:136px}
 #opening .number{font:560 1.03rem/1.4 var(--sans);font-variant-numeric:tabular-nums;text-decoration:none;color:var(--accent)}
 #opening h3:target .number,#opening .number:hover{text-decoration:underline}
 #opening a.source{text-decoration-color:#af6a50}
+.photo{margin:clamp(24px,4vw,36px) 0;break-inside:avoid}
+.enlarge,.photo img{display:block;width:100%}
+.enlarge{cursor:zoom-in}
+.photo img{height:auto;border-radius:4px;background:var(--line)}
+.earthrise img{aspect-ratio:1.9/1;object-fit:cover;object-position:50% 74%}
+.photo figcaption{font:400 .91rem/1.65 var(--sans);color:var(--note);margin-top:10px;text-wrap:pretty}
+.credit{display:inline-block;font-size:.96em}
 @media(max-width:520px){
+ .earthrise img{aspect-ratio:1.6/1}
+ .photo figcaption{font-size:.86rem;margin-top:8px}
  #opening h3{grid-template-columns:1.7rem auto;gap:.28rem}
  #opening .number{font-size:.95rem}
  .related a{font-size:1.22rem}
